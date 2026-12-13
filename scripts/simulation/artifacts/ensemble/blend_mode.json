@@ -1,1 +1,1 @@
-{"blend_mode": "weighted_mean", "blend_weights": [0.08239609582997662, 0.1167838279824309, 0.8008200761875925], "val_blend_logloss": {"logreg": 0.6615060719935848, "mean": 0.6299409442024348, "weighted_mean": 0.6210134052521886}}
+{"blend_mode": "weighted_mean", "blend_weights": [0.08142279918668192, 0.11876444095131802, 0.7998127598620001], "val_blend_logloss": {"logreg": 0.6617066538562257, "mean": 0.6293070943017183, "weighted_mean": 0.6205627852211641}}
